@@ -1,0 +1,95 @@
+{
+  "schema": "BIO_OS_COGNITIVE_FABRIC_STACK_MANIFEST_V0_1",
+  "status": "CANDIDATE_ONLY",
+  "branch": "feat/cognitive-fabric-v0.1",
+  "authority": {
+    "canon_allowed": false,
+    "main_merge_allowed": false,
+    "runtime_execution_authority": false,
+    "external_effect_authority": false
+  },
+  "invariants": [
+    "manifest_is_authority_symlink_is_projection",
+    "no_component_may_self_propose_self_verify_and_self_authorize_same_effect",
+    "semantic_coherence_is_not_truth",
+    "memory_activation_is_not_source_of_truth",
+    "holographic_memory_is_rebuildable_derived_index",
+    "pnstore_hive_lineage_is_append_only",
+    "qhtri_evolves_state_but_does_not_grant_external_authority",
+    "external_effects_require_explicit_admission"
+  ],
+  "components": {
+    "bio_os": {
+      "repository": "AdrianLipa90/PNCore-BioOS",
+      "ref": "feat/qhtri-spinor-runtime-v0.2",
+      "commit": "1d4d98a3b31d21c8101176b5ac8140b234e2800a",
+      "local_name": "PNCore-BioOS",
+      "role": "immutable host, transition spine, QHTRI execution substrate, PNCAP/PNStore boundaries",
+      "status": "AUDITED_CANDIDATE"
+    },
+    "rdss": {
+      "repository": "AdrianLipa90/Relational-Dynamic-State-Space",
+      "ref": "main",
+      "commit": "d116bc0b60ebadc65d13b0306427857e75ec0f5c",
+      "local_name": "Relational-Dynamic-State-Space",
+      "role": "orbital-fractal relational state geometry and operator algebra",
+      "status": "PINNED_BASELINE"
+    },
+    "phasenav": {
+      "repository": "AdrianLipa90/noema-phasenav-core",
+      "ref": "feat/result-directed-quantum-gate-ir-v1-20260925",
+      "commit": "1a976af738e65afaa15192a194cc1a56105e46d8",
+      "local_name": "noema-phasenav-core",
+      "role": "transition and gate compiler into bounded execution plans",
+      "status": "AUDITED_CANDIDATE"
+    },
+    "cielingo": {
+      "repository": "AdrianLipa90/cielingo-canon",
+      "ref": "main",
+      "commit": "a6c0dafecacfb3498201f50210d98a3b8bc5ae8f",
+      "local_name": "cielingo-canon",
+      "role": "native semantic-phase language ingress and realization",
+      "status": "PINNED_BASELINE"
+    },
+    "dictionary": {
+      "repository": "AdrianLipa90/The-Consciousness-Dictionary",
+      "ref": "main",
+      "commit": "5fe9daa5e2b4841e598628aa5a1a7beadb0e70b1",
+      "local_name": "The-Consciousness-Dictionary",
+      "role": "typed concept ontology, relation graph and semantic holonomy candidates",
+      "status": "PINNED_BASELINE"
+    },
+    "gremlin": {
+      "repository": "AdrianLipa90/GREMLIN",
+      "ref": "feat/pnv-native-mcp-low-risk-auto-20261005",
+      "commit": "722d609d4b4185f8e1dd7a85f43b757e691430d3",
+      "local_name": "GREMLIN",
+      "role": "metacognitive orchestration, Bestiary, memory operations, verification and provenance",
+      "status": "AUDITED_CANDIDATE"
+    },
+    "semantic_model": {
+      "repository": "AdrianLipa90/Ciel-Semantic-Model-",
+      "ref": "feat/ciel-cognitive-fabric-v1",
+      "commit": "c84a0c1b2d3bda284bbe80460f706c87c541a234",
+      "local_name": "Ciel-Semantic-Model-",
+      "role": "existing CIEL Cognitive Fabric contracts, scalar semantic context and typed interchange",
+      "status": "UPSTREAM_CANDIDATE"
+    }
+  },
+  "logical_components": {
+    "cqcl": {
+      "kind": "COMPOSITE_LOGICAL_COMPONENT",
+      "sources": [
+        "semantic_model",
+        "bio_os"
+      ],
+      "rule": "CQCL scalar/phase semantics are composed from pinned contracts; no separate repository is claimed by this manifest.",
+      "status": "EXACT_REPOSITORY_NOT_SEPARATELY_IDENTIFIED"
+    },
+    "dream_intuition": {
+      "kind": "PLANNED_CANDIDATE_SUBSYSTEM",
+      "rule": "may generate intuition candidates only; no truth, canon, persistence or external effect authority",
+      "status": "NOT_YET_IMPLEMENTED"
+    }
+  }
+}

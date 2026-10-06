@@ -1,0 +1,28 @@
+{
+  "schema": "BIO_OS_QHTRI_OPERATOR_ABI_V0_1",
+  "status": "CANDIDATE_ONLY",
+  "families": {
+    "K1": {
+      "name": "PHASE_LOCK_ANCHOR",
+      "role": "anchor, source, attractor and identity-restoring fields"
+    },
+    "K2": {
+      "name": "TORSION_COUPLING",
+      "role": "relational m:n phase coupling and offsets"
+    },
+    "K3": {
+      "name": "GAIN_MODULATION",
+      "role": "admission, salience and uncertainty modulation"
+    },
+    "K4": {
+      "name": "RECEIPT_OBSERVER",
+      "role": "zero-force provenance/evidence observation"
+    }
+  },
+  "semantic_profiles": "M0-M11 remain distinct semantic profiles over these numerical families.",
+  "authority": {
+    "state_evolution": true,
+    "canon_promotion": false,
+    "external_effect": false
+  }
+}
