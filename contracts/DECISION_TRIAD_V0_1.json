@@ -1,0 +1,79 @@
+{
+  "schema": "BIO_OS_DECISION_TRIAD_V0_1",
+  "status": "CANDIDATE_ONLY",
+  "principle": "Every consequential decision separates intuition/proposal, reason/verification, and emotion/salience; admission is a distinct fourth boundary.",
+  "axes": {
+    "I": {
+      "name": "INTUITION",
+      "function": "candidate_generation",
+      "authority": false
+    },
+    "R": {
+      "name": "REASON",
+      "function": "evidence_consistency_contradiction_check",
+      "authority": false
+    },
+    "E": {
+      "name": "EMOTION",
+      "function": "salience_value_urgency_modulation",
+      "truth_authority": false,
+      "execution_authority": false
+    }
+  },
+  "admission": {
+    "separate_from_triad": true,
+    "function": "convert an evaluated candidate into an admitted state transition or effect request",
+    "self_authorization_forbidden": true
+  },
+  "classes": [
+    {
+      "id": "D0",
+      "name": "LOCAL_DYNAMICS",
+      "triangulation": "LIGHT",
+      "examples": [
+        "QHTRI local phase evolution"
+      ],
+      "external_effect": false
+    },
+    {
+      "id": "D1",
+      "name": "COGNITIVE_SELECTION",
+      "triangulation": "REQUIRED",
+      "examples": [
+        "interpretation",
+        "path selection",
+        "attractor activation"
+      ],
+      "external_effect": false
+    },
+    {
+      "id": "D2",
+      "name": "DURABLE_STATE",
+      "triangulation": "STRONG",
+      "examples": [
+        "persistent memory",
+        "semantic relation promotion",
+        "learning candidate"
+      ],
+      "external_effect": false
+    },
+    {
+      "id": "D3",
+      "name": "WORLD_EFFECT",
+      "triangulation": "STRONG_PLUS_EXPLICIT_AUTHORITY",
+      "examples": [
+        "repository mutation",
+        "network action",
+        "device/API effect"
+      ],
+      "external_effect": true
+    }
+  ],
+  "forbidden": [
+    "same_principal_is_sole_proposer_verifier_and_authority_for_D1_D2_D3",
+    "emotion_implies_truth",
+    "intuition_implies_truth",
+    "reason_implies_permission",
+    "coherence_implies_canon"
+  ]
+}

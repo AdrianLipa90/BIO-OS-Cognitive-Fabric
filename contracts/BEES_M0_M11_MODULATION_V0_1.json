@@ -1,0 +1,40 @@
+{
+  "schema": "BIO_OS_BEES_M0_M11_MODULATION_V0_1",
+  "status": "CANDIDATE_ONLY",
+  "purpose": "Use BEES local holographic/moiré coherence as evidence and modulation input for M0-M11 without granting BEES direct authority over the layers.",
+  "inputs": [
+    "36D holographic memory cells",
+    "moire overlap/coherence",
+    "local mismatch/anomaly observations",
+    "hex/orbital derived address"
+  ],
+  "candidate_outputs": [
+    "coherence_finding",
+    "phase_offset_candidate",
+    "coupling_gain_candidate",
+    "uncertainty_candidate",
+    "reconcile_proposal"
+  ],
+  "primary_bindings": {
+    "M3": "semantic attractor gain evidence",
+    "M6": "relational torsion R/tau candidate evidence",
+    "M7": "multi-branch coherence/frustration evidence",
+    "M11": "uncertainty/no-go evidence"
+  },
+  "secondary_bindings": {
+    "M0": "observation-context coherence",
+    "M1": "working-patch coherence",
+    "M2": "episode consistency",
+    "M4": "validator evidence only",
+    "M8": "identity drift observation only; mutation forbidden",
+    "M9": "trajectory/holonomy comparison",
+    "M10": "receipt of BEES audit"
+  },
+  "firewall": [
+    "BEES does not directly mutate M0-M11",
+    "BEES coherence does not establish truth",
+    "BEES cannot promote canon",
+    "BEES cannot apply destructive memory operations",
+    "admission remains outside BEES"
+  ]
+}

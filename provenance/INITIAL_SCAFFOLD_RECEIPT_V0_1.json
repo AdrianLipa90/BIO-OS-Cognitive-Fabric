@@ -1,0 +1,39 @@
+{
+  "schema": "BIO_OS_COGNITIVE_FABRIC_INITIAL_SCAFFOLD_RECEIPT_V0_1",
+  "status": "PARTIAL_PASS",
+  "branch": "feat/cognitive-fabric-v0.1",
+  "scaffold_commit": "8595f180ca722a956c71fa1e94aaed494b6a97d3",
+  "main_base": "c3a1baa70f9d312bea8cff7c7c088eab187cce1d",
+  "checks": {
+    "local_contract_tests": {
+      "status": "PASS",
+      "passed": 4,
+      "failed": 0
+    },
+    "json_validation": {
+      "status": "PASS"
+    },
+    "link_components_python_compile": {
+      "status": "PASS"
+    },
+    "post_write_tree_readback": {
+      "status": "PASS",
+      "file_count": 16
+    },
+    "main_mutated": {
+      "status": "PASS",
+      "value": false
+    },
+    "gremlin_provenance_audit": {
+      "status": "BLOCKED_TOOL_INTERNAL_ERROR",
+      "completed": false
+    }
+  },
+  "claims": {
+    "canon_allowed": false,
+    "main_merge_allowed": false,
+    "gremlin_audit_passed": false,
+    "component_sources_mutated": false
+  },
+  "note": "GREMLIN Provenance connector returned internal errors for status, full run and route. No GREMLIN PASS is claimed. Retry is required before architecture-audit promotion."
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "BIO_OS_FABRIC_STATE_ABI_V0_1",
+  "status": "CANDIDATE_ONLY",
+  "state": {
+    "U": "active RDSS orbital patch / relational geometry",
+    "T": "CIELingo native semantic tensor/state",
+    "R": "active Dictionary relation graph",
+    "C": "CQCL typed scalar and relational-phase controls",
+    "Theta": "QHTRI phase state in T^36",
+    "Omega": "QHTRI frequency state",
+    "N": "spinor turn lineage candidate; live promotion separately gated",
+    "Z": "spinor sheet parity derived from N",
+    "M": "GREMLIN/Memory provenance and working lineage",
+    "D": "current decision-triad evidence bundle"
+  },
+  "dimension_rules": {
+    "Theta": 36,
+    "Omega": 36,
+    "finite_required": true
+  },
+  "authority": "STATE_DESCRIPTION_ONLY"
+}
